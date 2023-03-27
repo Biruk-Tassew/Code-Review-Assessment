@@ -1,4 +1,5 @@
 # function to calculate area of a circle
+import utils.session
 def calculateArea(radius):
     return 3.14 * radius ** 2
 
@@ -42,6 +43,7 @@ def is_valid_parenthesis(s):
         return False
     
     return True
+
 
 # This function return the squared of the given number
 def get_square(number):
