@@ -1,4 +1,5 @@
 # function to calculate area of a circle
+import utils.session
 def calculateArea(radius):
     return 3.14 * radius ** 2
 
